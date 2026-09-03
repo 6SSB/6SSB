@@ -64,9 +64,9 @@ I enjoy learning by building projects and experimenting with code.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=6SSB&show_icons=true&theme=radical&hide_border=true" height="170">
+![6SSB's GitHub Stats](https://github-readme-stats.vercel.app/api?username=6SSB&show_icons=true&theme=radical)
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=6SSB&layout=compact&theme=radical&hide_border=true" height="170">
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=6SSB&layout=compact&theme=radical)
 
 </div>
 
