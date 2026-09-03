@@ -64,9 +64,9 @@ I enjoy learning by building projects and experimenting with code.
 
 <div align="center">
 
-![6SSB's GitHub Stats](https://github-readme-stats.vercel.app/api?username=6SSB&show_icons=true&theme=radical)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=6SSB&theme=radical">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=6SSB&layout=compact&theme=radical)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=6SSB&theme=radical">
 
 </div>
 
