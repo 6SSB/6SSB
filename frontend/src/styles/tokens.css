@@ -1,0 +1,52 @@
+:root {
+  /* Exact 6SSB Colour Palette */
+  --bg-midnight: #080A12;
+  --bg-elevated: #0C1120;
+  --bg-surface: rgba(14, 21, 42, 0.62);
+  --bg-surface-strong: rgba(14, 24, 52, 0.82);
+
+  --accent-blue: #126BFF;
+  --accent-blue-soft: rgba(18, 107, 255, 0.18);
+  --accent-blue-border: rgba(18, 107, 255, 0.45);
+  --accent-violet: #713CFF;
+  --accent-violet-soft: rgba(113, 60, 255, 0.18);
+  --accent-red: #FF304F;
+  --accent-red-soft: rgba(255, 48, 79, 0.15);
+
+  --text-white: #FFFFFF;
+  --text-silver: #A8B5D0;
+  --text-muted: rgba(168, 181, 208, 0.72);
+
+  --border-subtle: rgba(168, 181, 208, 0.14);
+  --border-blue: rgba(18, 107, 255, 0.38);
+  --border-blue-bright: rgba(18, 107, 255, 0.72);
+
+  /* Typography */
+  --font-display: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Sidebar Layout */
+  --sidebar-expanded: 256px;
+  --sidebar-collapsed: 78px;
+  --content-max: 1120px;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --glow-blue: 0 0 28px rgba(18, 107, 255, 0.24);
+  --glow-violet: 0 0 36px rgba(113, 60, 255, 0.2);
+  --shadow-glass: 0 18px 48px rgba(0, 0, 0, 0.48);
+
+  /* Z-index layers */
+  --z-atmosphere: 0;
+  --z-main: 10;
+  --z-sidebar: 40;
+  --z-modal: 70;
+  --z-loader: 90;
+  --z-cursor: 100;
+}
