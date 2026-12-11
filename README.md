@@ -1,243 +1,84 @@
-
 <div align="center">
 
-<img src="assets/6ssb-orbit.svg" width="100%" alt="6SSB animated engineering banner"/>
+# 6SSB <sup> / PROFILE SYSTEM</sup>
 
-<br/>
+### BUILD · EXPLORE · EXPERIMENT
 
-<a href="https://6ssb.vercel.app">
-  <img src="https://img.shields.io/badge/PORTFOLIO-526BFF?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://github.com/6SSB">
-  <img src="https://img.shields.io/badge/GITHUB-181B28?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+A modular GitHub identity system.
+
+**Designed around code. Built around creativity.**
+
+<br>
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-6SSB-526BFF?style=for-the-badge&logo=vercel&logoColor=white)](https://6ssb.vercel.app)
+[![GitHub](https://img.shields.io/badge/GITHUB-6SSB-8255D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/6SSB)
 
 </div>
 
 ---
 
-## 01 / ABOUT
+## 01 — THE PROJECT
 
-```yaml
-identity: 6SSB
-role: Developer & Technology Explorer
+This repository is the development environment behind my GitHub identity.
 
-focus:
-  - Full-Stack Development
-  - AI & Machine Learning
-  - Backend Engineering
-  - Server Infrastructure
-  - Cybersecurity
-  - Community Technology
+Instead of keeping everything inside one enormous Markdown file, I'm building a modular system that combines:
 
-currently_learning:
-  - React
-  - Python
-  - Django
-  - PostgreSQL
-  - APIs
-  - AI Integrations
-  - Linux
+- Custom profile content.
+- Original graphics and animations.
+- Project showcases.
+- Dynamic statistics.
+- Python-based README generation.
+- GitHub Actions automation.
 
-mindset: Build. Learn. Experiment.
-```
+The goal is to make my GitHub profile feel like an extension of my developer portfolio.
 
-I build websites, applications, tools and digital experiences for communities. I enjoy understanding the systems behind software, experimenting with new technologies and turning ideas into working projects.
+## 02 — SYSTEM ARCHITECTURE
 
-Gaming with learning is awesome.
+| Directory | Responsibility |
+|:---|:---|
+| `profile/` | Identity and profile configuration |
+| `profile/sections/` | Independent profile content |
+| `assets/` | Visual assets and animations |
+| `scripts/` | Python generation system |
+| `.github/workflows/` | Automated workflows |
 
-## 02 / ENGINEERING DOMAINS
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### 🌐 Full-Stack Web
-
-Building responsive React interfaces and connecting them with structured backend APIs.
-
-</td>
-<td width="33%" valign="top">
-
-### 🧠 AI & Machine Learning
-
-Exploring AI tooling, MCP servers, model integrations and machine learning concepts.
-
-</td>
-<td width="33%" valign="top">
-
-### ⚙️ Backend & Servers
-
-Python, Django, PostgreSQL, API architecture and deployment.
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-
-### 🔐 Cybersecurity
-
-Application security, authentication, validation and secure development.
-
-</td>
-<td width="33%" valign="top">
-
-### 🛠️ Community Tech
-
-Building websites, tools and digital platforms for online communities.
-
-</td>
-<td width="33%" valign="top">
-
-### 🎮 Gaming & Game Dev
-
-Exploring game systems, mechanics and interactive experiences.
-
-</td>
-</tr>
-</table>
-
-## 03 / PROJECTS & EXPERIMENTS
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🚗 Redline Automotive
-
-![In Progress](https://img.shields.io/badge/STATUS-IN_PROGRESS-477CFF?style=flat-square)
-
-A CPM community marketplace and automotive platform.
-
-**Stack:** React, Django
-
-</td>
-<td width="50%" valign="top">
-
-### 🎮 Mini RPG
-
-![In Progress](https://img.shields.io/badge/STATUS-IN_PROGRESS-477CFF?style=flat-square)
-
-A full-stack RPG project with game mechanics and backend integration.
-
-**Stack:** React, Django, PostgreSQL
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🗺️ Maple MC
-
-![Completed](https://img.shields.io/badge/STATUS-COMPLETED-238B65?style=flat-square)
-![Offline](https://img.shields.io/badge/SERVICE-OFFLINE-777777?style=flat-square)
-
-A completed Minecraft-related project that is currently offline.
-
-</td>
-<td width="50%" valign="top">
-
-### 🧪 First MCP Server
-
-![Experiment](https://img.shields.io/badge/TYPE-EXPERIMENT-9868E8?style=flat-square)
-![Online](https://img.shields.io/badge/STATUS-ONLINE-238B65?style=flat-square)
-
-An experimental Python-based Model Context Protocol server.
-
-**Stack:** Python, MCP
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💬 Online Spamming Chat
-
-![In Progress](https://img.shields.io/badge/STATUS-IN_PROGRESS-477CFF?style=flat-square)
-
-An ongoing online chat project.
-
-</td>
-<td width="50%" valign="top">
-
-### 🔬 More Experiments
-
-Continuously exploring new ideas, technologies and development concepts.
-
-</td>
-</tr>
-</table>
-
-## 04 / TECHNOLOGY STACK
+## 03 — VISUAL IDENTITY
 
 <div align="center">
 
-**LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=python,js,html,css" />
-
-**FRONTEND & BACKEND**
-
-<img src="https://skillicons.dev/icons?i=react,vite,django" />
-
-**DATABASE & DEVELOPMENT**
-
-<img src="https://skillicons.dev/icons?i=postgres,git,github,vscode" />
-
-**INFRASTRUCTURE & DEPLOYMENT**
-
-<img src="https://skillicons.dev/icons?i=linux,vercel" />
+| COLOR | HEX |
+|:---:|:---:|
+| <img src="https://singlecolorimage.com/get/080B18/40x20" alt="Dark"/> | `#080B18` |
+| <img src="https://singlecolorimage.com/get/526BFF/40x20" alt="Blue"/> | `#526BFF` |
+| <img src="https://singlecolorimage.com/get/8255D9/40x20" alt="Violet"/> | `#8255D9` |
+| <img src="https://singlecolorimage.com/get/F04468/40x20" alt="Red"/> | `#F04468` |
 
 </div>
 
-## 05 / GITHUB STATISTICS
+**Design principles:** minimal, futuristic, technical, animated and readable.
+
+## 04 — TECHNOLOGY
+
+`Python` · `JavaScript` · `JSON` · `Markdown` · `GitHub Actions` · `SVG` · `GIF`
+
+## 05 — DEVELOPMENT ROADMAP
+
+- [x] Establish profile identity and configuration.
+- [x] Create modular content structure.
+- [ ] Build the README generation engine.
+- [ ] Design original animated assets.
+- [ ] Create custom project showcase cards.
+- [ ] Generate dynamic GitHub statistics.
+- [ ] Automate profile updates with GitHub Actions.
+
+---
 
 <div align="center">
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=6SSB&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B18&title_color=819AFF&icon_color=9C6BFF&text_color=C9D1D9&include_all_commits=true" />
+**6SSB / SYSTEM DEVELOPMENT**
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=6SSB&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B18&title_color=819AFF&text_color=C9D1D9&langs_count=8" />
+`STATUS: UNDER CONSTRUCTION`
 
-</div>
-
-## 06 / CONTRIBUTION STREAK
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=6SSB&theme=tokyonight&hide_border=true&background=080B18&ring=526BFF&fire=FF456D&currStreakLabel=819AFF&sideLabels=C9D1D9&dates=8995B8&timezone=Asia%2FKolkata" width="90%" />
-
-</div>
-
-## 07 / CONTRIBUTION HISTORY
-
-<div align="center">
-
-Explore my actual GitHub contribution calendar:
-
-<a href="https://github.com/6SSB">
-  <img src="https://img.shields.io/badge/VIEW_CONTRIBUTION_CALENDAR-6SSB-526BFF?style=for-the-badge&logo=github"/>
-</a>
-
-</div>
-
-## 08 / CONNECT
-
-<div align="center">
-
-<a href="https://github.com/6SSB">
-  <img src="https://img.shields.io/badge/GitHub-6SSB-181B28?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://6ssb.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-6SSB-526BFF?style=for-the-badge&logo=vercel"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=6SSB&label=PROFILE%20VIEWS&color=526BFF&style=flat-square"/>
-
-<br/><br/>
-
-**BUILD. EXPLORE. EXPERIMENT.**
+[OPEN PORTFOLIO](https://6ssb.vercel.app)
 
 </div>
