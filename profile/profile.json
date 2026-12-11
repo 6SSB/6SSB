@@ -1,1 +1,90 @@
 
+{
+  "identity": {
+    "username": "6SSB",
+    "display_name": "6SSB",
+    "role": "Full-Stack Developer & AI/ML Enthusiast",
+    "portfolio": "https://6ssb.vercel.app",
+    "github": "https://github.com/6SSB",
+    "tagline": "Build. Explore. Experiment.",
+    "philosophy": "Gaming with learning is awesome."
+  },
+  "location": "Kerala, India",
+  "interests": [
+    "Full-Stack Development",
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Backend Engineering",
+    "Cybersecurity",
+    "Infrastructure",
+    "Community Technology",
+    "Game Development"
+  ],
+  "technologies": {
+    "languages": ["Python", "JavaScript", "HTML", "CSS"],
+    "frontend": ["React", "Vite"],
+    "backend": ["Django"],
+    "database": ["PostgreSQL"],
+    "tools": ["Git", "GitHub", "VS Code"],
+    "infrastructure": ["Linux", "Vercel"]
+  },
+  "projects": [
+    {
+      "name": "Redline Automotive",
+      "description": "A CPM community marketplace and platform.",
+      "stage": "in_progress",
+      "availability": "not_confirmed",
+      "technologies": ["React", "Django"]
+    },
+    {
+      "name": "Mini RPG",
+      "description": "A full-stack RPG project.",
+      "stage": "in_progress",
+      "availability": "not_confirmed",
+      "technologies": ["React", "Django", "PostgreSQL"]
+    },
+    {
+      "name": "Maple MC",
+      "description": "A completed Minecraft-related project.",
+      "stage": "completed",
+      "availability": "offline",
+      "technologies": []
+    },
+    {
+      "name": "First MCP Server",
+      "description": "An experimental Python MCP server.",
+      "stage": "experiment",
+      "availability": "online",
+      "technologies": ["Python", "MCP"]
+    },
+    {
+      "name": "Online Spamming Chat",
+      "description": "An ongoing online chat project.",
+      "stage": "in_progress",
+      "availability": "not_confirmed",
+      "technologies": []
+    },
+    {
+      "name": "6SSB Portfolio",
+      "description": "Personal developer portfolio.",
+      "stage": "published",
+      "availability": "online",
+      "technologies": ["React", "Vercel"],
+      "url": "https://6ssb.vercel.app"
+    }
+  ],
+  "sections": [
+    "about",
+    "skills",
+    "projects",
+    "community",
+    "philosophy"
+  ],
+  "theme": {
+    "background": "#080B18",
+    "primary": "#526BFF",
+    "secondary": "#8255D9",
+    "accent": "#F04468",
+    "style": "hybrid"
+  }
+}
