@@ -1,83 +1,74 @@
 
-<!-- ===================================================== -->
-<!--                    6SSB PROFILE                       -->
-<!-- ===================================================== -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,35:182B68,70:5534A5,100:080B18&height=230&section=header&text=6SSB&fontSize=85&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%2FML%20ENTHUSIAST&descSize=15&descAlignY=60&descColor=C4C9FF" width="100%" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=8B9CFF&center=true&vCenter=true&width=650&lines=Building+real-world+software+%F0%9F%9A%80;Exploring+AI%2C+ML+%26+MCP+servers;Engineering+backend+systems+%26+APIs;Learning.+Building.+Experimenting." alt="Typing SVG" />
+<img src="assets/6ssb-orbit.svg" width="100%" alt="6SSB animated engineering banner"/>
 
 <br/>
 
 <a href="https://6ssb.vercel.app">
-<img src="https://img.shields.io/badge/PORTFOLIO-6SSB-526BFF?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/PORTFOLIO-526BFF?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 <a href="https://github.com/6SSB">
-<img src="https://img.shields.io/badge/GITHUB-6SSB-161B22?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GITHUB-181B28?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-## `01` — ABOUT ME
+## 01 / ABOUT
 
 ```yaml
-name: 6SSB
+identity: 6SSB
 role: Developer & Technology Explorer
 
-interests:
-  - Full-Stack Engineering
-  - Artificial Intelligence & Machine Learning
-  - Backend Architecture & APIs
-  - Server Management & Infrastructure
-  - Cybersecurity & Web Security
+focus:
+  - Full-Stack Development
+  - AI & Machine Learning
+  - Backend Engineering
+  - Server Infrastructure
+  - Cybersecurity
   - Community Technology
-  - Game Development
 
 currently_learning:
-  - Advanced React
-  - Python & Django
+  - React
+  - Python
+  - Django
   - PostgreSQL
-  - MCP & AI Integrations
-  - Linux & Deployment
+  - APIs
+  - AI Integrations
+  - Linux
 
-philosophy: "Gaming with learning is awesome."
+mindset: Build. Learn. Experiment.
 ```
 
-I enjoy building websites, applications, tools and technology for communities — sometimes professionally and sometimes voluntarily.
+I build websites, applications, tools and digital experiences for communities. I enjoy understanding the systems behind software, experimenting with new technologies and turning ideas into working projects.
 
-I believe in understanding the engineering behind software, not just writing code that works.
+Gaming with learning is awesome.
 
----
+## 02 / ENGINEERING DOMAINS
 
-## `02` — ENGINEERING DOMAINS
-
-<table width="100%">
+<table>
 <tr>
 <td width="33%" valign="top">
 
 ### 🌐 Full-Stack Web
 
-Designing responsive interfaces and building full-stack applications using React, Python and Django.
+Building responsive React interfaces and connecting them with structured backend APIs.
 
 </td>
 <td width="33%" valign="top">
 
 ### 🧠 AI & Machine Learning
 
-Experimenting with AI tooling, MCP servers, model integrations and machine learning concepts.
+Exploring AI tooling, MCP servers, model integrations and machine learning concepts.
 
 </td>
 <td width="33%" valign="top">
 
 ### ⚙️ Backend & Servers
 
-Learning API architecture, PostgreSQL data modelling, server management and cloud deployment.
+Python, Django, PostgreSQL, API architecture and deployment.
 
 </td>
 </tr>
@@ -86,58 +77,50 @@ Learning API architecture, PostgreSQL data modelling, server management and clou
 
 ### 🔐 Cybersecurity
 
-Exploring secure authentication, input validation, web security and application protection.
+Application security, authentication, validation and secure development.
 
 </td>
 <td width="33%" valign="top">
 
 ### 🛠️ Community Tech
 
-Creating websites, tools and digital experiences for online communities.
+Building websites, tools and digital platforms for online communities.
 
 </td>
 <td width="33%" valign="top">
 
-### 🎮 Gaming & Game Development
+### 🎮 Gaming & Game Dev
 
-Exploring game systems, interactive mechanics and development concepts.
+Exploring game systems, mechanics and interactive experiences.
 
 </td>
 </tr>
 </table>
 
----
+## 03 / PROJECTS & EXPERIMENTS
 
-## `03` — PROJECTS & EXPERIMENTS
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/PROJECTS-AND_EXPERIMENTS-192A55?style=for-the-badge&logo=github&logoColor=white" />
-
-</div>
-
-<table width="100%">
+<table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🚗 Redline Automotive
 
-**<img src="https://img.shields.io/badge/IN_PROGRESS-3878FF?style=flat-square" />**
+![In Progress](https://img.shields.io/badge/STATUS-IN_PROGRESS-477CFF?style=flat-square)
 
-A community-driven CPM marketplace and platform.
+A CPM community marketplace and automotive platform.
 
-`React` `Frontend` `Django`
+**Stack:** React, Django
 
 </td>
 <td width="50%" valign="top">
 
 ### 🎮 Mini RPG
 
-**<img src="https://img.shields.io/badge/IN_PROGRESS-3878FF?style=flat-square" />**
+![In Progress](https://img.shields.io/badge/STATUS-IN_PROGRESS-477CFF?style=flat-square)
 
-A full-stack RPG project exploring game systems and backend integration.
+A full-stack RPG project with game mechanics and backend integration.
 
-`React` `Django` `PostgreSQL`
+**Stack:** React, Django, PostgreSQL
 
 </td>
 </tr>
@@ -146,22 +129,22 @@ A full-stack RPG project exploring game systems and backend integration.
 
 ### 🗺️ Maple MC
 
-**<img src="https://img.shields.io/badge/COMPLETED-22A06B?style=flat-square" />**
-**<img src="https://img.shields.io/badge/OFFLINE-777777?style=flat-square" />**
+![Completed](https://img.shields.io/badge/STATUS-COMPLETED-238B65?style=flat-square)
+![Offline](https://img.shields.io/badge/SERVICE-OFFLINE-777777?style=flat-square)
 
-A completed project that is currently offline.
+A completed Minecraft-related project that is currently offline.
 
 </td>
 <td width="50%" valign="top">
 
 ### 🧪 First MCP Server
 
-**<img src="https://img.shields.io/badge/EXPERIMENT-9B65E8?style=flat-square" />**
-**<img src="https://img.shields.io/badge/ONLINE-22A06B?style=flat-square" />**
+![Experiment](https://img.shields.io/badge/TYPE-EXPERIMENT-9868E8?style=flat-square)
+![Online](https://img.shields.io/badge/STATUS-ONLINE-238B65?style=flat-square)
 
 An experimental Python-based Model Context Protocol server.
 
-`Python` `MCP`
+**Stack:** Python, MCP
 
 </td>
 </tr>
@@ -170,110 +153,91 @@ An experimental Python-based Model Context Protocol server.
 
 ### 💬 Online Spamming Chat
 
-**<img src="https://img.shields.io/badge/IN_PROGRESS-3878FF?style=flat-square" />**
+![In Progress](https://img.shields.io/badge/STATUS-IN_PROGRESS-477CFF?style=flat-square)
 
-An ongoing chat-related project.
+An ongoing online chat project.
 
 </td>
 <td width="50%" valign="top">
 
-### 💻 6SSB Portfolio
+### 🔬 More Experiments
 
-**<img src="https://img.shields.io/badge/ONLINE-22A06B?style=flat-square" />**
-
-My personal developer portfolio and technology showcase.
-
-`React` `Vercel`
-
-[Visit Portfolio ↗](https://6ssb.vercel.app)
+Continuously exploring new ideas, technologies and development concepts.
 
 </td>
 </tr>
 </table>
 
----
-
-## `04` — TECHNOLOGY STACK
+## 04 / TECHNOLOGY STACK
 
 <div align="center">
 
-### Languages
+**LANGUAGES**
 
 <img src="https://skillicons.dev/icons?i=python,js,html,css" />
 
-### Frontend & Backend
+**FRONTEND & BACKEND**
 
-<img src="https://skillicons.dev/icons?i=react,vite,django,nodejs" />
+<img src="https://skillicons.dev/icons?i=react,vite,django" />
 
-### Database & Infrastructure
+**DATABASE & DEVELOPMENT**
 
-<img src="https://skillicons.dev/icons?i=postgres,linux,docker,git,github,vercel" />
+<img src="https://skillicons.dev/icons?i=postgres,git,github,vscode" />
 
-### Development Tools
+**INFRASTRUCTURE & DEPLOYMENT**
 
-<img src="https://skillicons.dev/icons?i=vscode,github,postman" />
+<img src="https://skillicons.dev/icons?i=linux,vercel" />
 
 </div>
 
----
-
-## `05` — GITHUB STATISTICS
+## 05 / GITHUB STATISTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=6SSB&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B18&title_color=8193FF&icon_color=9C7CFF&text_color=C9D1D9&rank_icon=github&include_all_commits=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=6SSB&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B18&title_color=819AFF&icon_color=9C6BFF&text_color=C9D1D9&include_all_commits=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=6SSB&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B18&title_color=8193FF&text_color=C9D1D9&langs_count=8" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=6SSB&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B18&title_color=819AFF&text_color=C9D1D9&langs_count=8" />
 
 </div>
 
----
-
-## `06` — CONTRIBUTION STREAK
+## 06 / CONTRIBUTION STREAK
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=6SSB&theme=tokyonight&hide_border=true&background=080B18&stroke=394A80&ring=795CFF&fire=FF5268&currStreakLabel=8193FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8993AD" width="85%" />
-
-<br/><br/>
-
-### Contribution Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=6SSB&bg_color=080B18&color=8193FF&line=795CFF&point=FFFFFF&area=true&hide_border=true" width="100%" />
+<img src="https://streak-stats.demolab.com?user=6SSB&theme=tokyonight&hide_border=true&background=080B18&ring=526BFF&fire=FF456D&currStreakLabel=819AFF&sideLabels=C9D1D9&dates=8995B8&timezone=Asia%2FKolkata" width="90%" />
 
 </div>
 
----
-
-## `07` — CONTRIBUTION SNAKE
+## 07 / CONTRIBUTION HISTORY
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/6SSB/6SSB/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
+Explore my actual GitHub contribution calendar:
+
+<a href="https://github.com/6SSB">
+  <img src="https://img.shields.io/badge/VIEW_CONTRIBUTION_CALENDAR-6SSB-526BFF?style=for-the-badge&logo=github"/>
+</a>
 
 </div>
 
----
-
-## `08` — CONNECT WITH ME
+## 08 / CONNECT
 
 <div align="center">
 
 <a href="https://github.com/6SSB">
-<img src="https://img.shields.io/badge/GitHub-6SSB-161B22?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/GitHub-6SSB-181B28?style=for-the-badge&logo=github"/>
 </a>
+
 <a href="https://6ssb.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-Visit-526BFF?style=for-the-badge&logo=vercel" />
+  <img src="https://img.shields.io/badge/Portfolio-6SSB-526BFF?style=for-the-badge&logo=vercel"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=6SSB&label=PROFILE%20VIEWS&color=526BFF&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=6SSB&label=PROFILE%20VIEWS&color=526BFF&style=flat-square"/>
 
 <br/><br/>
 
 **BUILD. EXPLORE. EXPERIMENT.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,50:293B88,100:5534A5&height=120&section=footer" width="100%" />
 
 </div>
