@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+  <defs>
+    <linearGradient id="pr-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05060A"/>
+      <stop offset="55%" stop-color="#080D1B"/>
+      <stop offset="100%" stop-color="#05060A"/>
+    </linearGradient>
+    <linearGradient id="pr-energy" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#426BFF"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#FF3158"/>
+    </linearGradient>
+    <radialGradient id="pr-glow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#426BFF" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#05060A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pr-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#182246" stroke-width="1" stroke-opacity="0.7"/>
+    </pattern>
+  </defs>
+  <rect x="2" y="2" width="996" height="296" rx="18" fill="url(#pr-bg)" stroke="url(#pr-energy)" stroke-width="1.8"/>
+  <rect x="2" y="2" width="996" height="296" rx="18" fill="url(#pr-grid)" opacity="0.4"/>
+  <ellipse cx="500" cy="154" rx="380" ry="120" fill="url(#pr-glow)"/>
+  <line x1="500" y1="154" x2="185" y2="92" stroke="url(#pr-energy)" stroke-width="1.6" stroke-opacity="0.55"/>
+  <line x1="500" y1="154" x2="500" y2="74" stroke="url(#pr-energy)" stroke-width="1.6" stroke-opacity="0.55"/>
+  <line x1="500" y1="154" x2="815" y2="92" stroke="url(#pr-energy)" stroke-width="1.6" stroke-opacity="0.55"/>
+  <line x1="500" y1="154" x2="185" y2="222" stroke="url(#pr-energy)" stroke-width="1.6" stroke-opacity="0.55"/>
+  <line x1="500" y1="154" x2="500" y2="236" stroke="url(#pr-energy)" stroke-width="1.6" stroke-opacity="0.55"/>
+  <line x1="500" y1="154" x2="815" y2="222" stroke="url(#pr-energy)" stroke-width="1.6" stroke-opacity="0.55"/>
+  <circle cx="500" cy="154" r="24" fill="#05060A" stroke="#F4F6FF" stroke-width="2">
+    <animate attributeName="r" values="22;27;22" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="500" y="159" text-anchor="middle" font-family="monospace" font-size="11" font-weight="bold" fill="#F4F6FF">CORE</text>
+  <g><rect x="70" y="64" width="230" height="56" rx="14" fill="#080D1B" stroke="#426BFF" stroke-width="1.8"/><text x="185" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#F4F6FF">Redline Automotive</text><text x="185" y="108" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#426BFF">IN PROGRESS</text></g><g><rect x="385" y="46" width="230" height="56" rx="14" fill="#080D1B" stroke="#8B5CF6" stroke-width="1.8"/><text x="500" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#F4F6FF">Mini RPG</text><text x="500" y="90" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#8B5CF6">IN PROGRESS</text></g><g><rect x="700" y="64" width="230" height="56" rx="14" fill="#080D1B" stroke="#FF3158" stroke-width="1.8"/><text x="815" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#F4F6FF">Maple MC</text><text x="815" y="108" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#FF3158">COMPLETED — OFFLINE</text></g><g><rect x="70" y="194" width="230" height="56" rx="14" fill="#080D1B" stroke="#426BFF" stroke-width="1.8"/><text x="185" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#F4F6FF">First MCP Server</text><text x="185" y="238" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#426BFF">EXPERIMENT — ONLINE</text></g><g><rect x="385" y="208" width="230" height="56" rx="14" fill="#080D1B" stroke="#8B5CF6" stroke-width="1.8"/><text x="500" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#F4F6FF">Online Spamming Chat</text><text x="500" y="252" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#8B5CF6">IN PROGRESS</text></g><g><rect x="700" y="194" width="230" height="56" rx="14" fill="#080D1B" stroke="#426BFF" stroke-width="1.8"/><text x="815" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#F4F6FF">6SSB Portfolio</text><text x="815" y="238" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#426BFF">PUBLISHED — ONLINE</text></g>
+</svg>

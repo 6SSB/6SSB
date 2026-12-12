@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="210" viewBox="0 0 490 210">
+  <rect x="2" y="2" width="486" height="206" rx="16" fill="#080D1B" stroke="#8B5CF6" stroke-width="1.8"/>
+  <text x="24" y="30" font-family="monospace" font-size="11.5" fill="#8B5CF6">PUBLIC REPOSITORY LANGUAGES (2 REPOS)</text>
+  <text x="24" y="62" font-family="monospace" font-size="11.5" fill="#F4F6FF">JavaScript</text><rect x="135" y="52" width="270" height="10" rx="5" fill="#05060A"/><rect x="135" y="52" width="135" height="10" rx="5" fill="#426BFF"/><text x="466" y="62" text-anchor="end" font-family="monospace" font-size="11" fill="#94A3C8">50.0%</text><text x="24" y="89" font-family="monospace" font-size="11.5" fill="#F4F6FF">Python</text><rect x="135" y="79" width="270" height="10" rx="5" fill="#05060A"/><rect x="135" y="79" width="135" height="10" rx="5" fill="#8B5CF6"/><text x="466" y="89" text-anchor="end" font-family="monospace" font-size="11" fill="#94A3C8">50.0%</text>
+  <text x="24" y="194" font-family="monospace" font-size="9.5" fill="#94A3C8">Calculated from primary language of public non-fork repos.</text>
+</svg>

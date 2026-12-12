@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#080D1B" stroke="#F4F6FF" stroke-width="2"/>
+  
+  <path d="M32 16c6 0 10 5 10 12 0 8 4 14 4 18H18c0-4 4-10 4-18 0-7 4-12 10-12z" fill="none" stroke="#F4F6FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="54" y="56" text-anchor="end" font-family="monospace" font-size="9" font-weight="bold" fill="#F4F6FF">LX</text>
+</svg>

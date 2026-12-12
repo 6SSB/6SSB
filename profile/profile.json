@@ -1,41 +1,115 @@
-
 {
   "identity": {
     "username": "6SSB",
     "display_name": "6SSB",
-    "role": "Full-Stack Developer & AI/ML Enthusiast",
+    "role": "Developer · Builder · Experimenter",
     "tagline": "BUILD. EXPLORE. EXPERIMENT.",
     "portfolio": "https://6ssb.vercel.app",
     "github": "https://github.com/6SSB",
-    "location": "Kerala, India",
+    "location": "Vattaloor PO, Malappuram DT, Kerala ST, India",
     "philosophy": "Gaming with learning is awesome."
   },
   "theme": {
-    "background": "#080B18",
-    "surface": "#10152C",
-    "blue": "#526BFF",
-    "violet": "#8255D9",
-    "red": "#F04468",
-    "text": "#FFFFFF"
+    "deep_black": "#05060A",
+    "dark_navy": "#080D1B",
+    "electric_blue": "#426BFF",
+    "neon_violet": "#8B5CF6",
+    "crimson_red": "#FF3158",
+    "white": "#F4F6FF",
+    "muted": "#94A3C8",
+    "grid": "#182246"
   },
   "technologies": {
-    "languages": ["Python", "JavaScript", "HTML", "CSS"],
+    "languages": ["Python", "JavaScript", "HTML", "CSS", "SQL"],
     "frontend": ["React", "Vite"],
-    "backend": ["Django"],
-    "database": ["PostgreSQL"],
-    "tools": ["Git", "GitHub", "VS Code"],
-    "infrastructure": ["Linux", "Vercel"],
-    "protocols": ["MCP"]
+    "backend": ["Django", "Django REST Framework"],
+    "database": ["PostgreSQL", "Neon PostgreSQL"],
+    "ai_and_protocols": ["MCP", "AI Integrations"],
+    "tools_and_infra": ["Git", "GitHub", "VS Code", "Linux", "Vercel", "Render"]
   },
   "interests": [
-    "Full-Stack Development",
-    "Artificial Intelligence",
-    "Machine Learning",
-    "Backend Engineering",
-    "Cybersecurity",
-    "Infrastructure",
-    "Community Technology",
-    "Game Development"
+    "Full-stack development",
+    "Artificial Intelligence and Machine Learning",
+    "Backend engineering",
+    "Python development",
+    "Web technologies",
+    "MCP and AI integrations",
+    "Cybersecurity and secure development",
+    "Gaming and technology"
+  ],
+  "projects": [
+    {
+      "id": "redline",
+      "number": "01",
+      "name": "Redline Automotive",
+      "status": "IN PROGRESS",
+      "badge_color": "#426BFF",
+      "purpose": "A CPM (Car Parking Multiplayer) community marketplace.",
+      "details": "Role: Developer & Supporter (6SSB) · Founder: Anas (CEO & Founder). Django backend created; not yet connected to frontend.",
+      "technologies": ["React", "Vite", "Django", "PostgreSQL"],
+      "card_asset": "assets/projects/redline.svg",
+      "url": null
+    },
+    {
+      "id": "mini-rpg",
+      "number": "02",
+      "name": "Mini RPG",
+      "status": "IN PROGRESS",
+      "badge_color": "#8B5CF6",
+      "purpose": "A mini role-playing game project.",
+      "details": "Frontend on Vercel, backend on Render, database on Neon PostgreSQL.",
+      "technologies": ["React", "Django", "PostgreSQL", "Python"],
+      "card_asset": "assets/projects/mini-rpg.svg",
+      "url": null
+    },
+    {
+      "id": "maple-mc",
+      "number": "03",
+      "name": "Maple MC",
+      "status": "COMPLETED — OFFLINE",
+      "badge_color": "#FF3158",
+      "purpose": "A Minecraft server project.",
+      "details": "Completed server setup and community project; currently offline.",
+      "technologies": ["Minecraft", "Server Setup", "Community"],
+      "card_asset": "assets/projects/maple-mc.svg",
+      "url": null
+    },
+    {
+      "id": "first-mcp",
+      "number": "04",
+      "name": "First MCP Server",
+      "status": "EXPERIMENT — ONLINE",
+      "badge_color": "#426BFF",
+      "purpose": "A Python-based MCP server experiment.",
+      "details": "Experimental Model Context Protocol server exploring AI tool integration.",
+      "technologies": ["Python", "MCP", "AI Tooling"],
+      "card_asset": "assets/projects/first-mcp.svg",
+      "url": null
+    },
+    {
+      "id": "spamming-chat",
+      "number": "05",
+      "name": "Online Spamming Chat",
+      "status": "IN PROGRESS",
+      "badge_color": "#8B5CF6",
+      "purpose": "An online chat project.",
+      "details": "Active messaging experiment currently in development.",
+      "technologies": ["Web", "JavaScript", "Real-Time UI"],
+      "card_asset": "assets/projects/spamming-chat.svg",
+      "url": null
+    },
+    {
+      "id": "portfolio",
+      "number": "06",
+      "name": "6SSB Portfolio",
+      "status": "PUBLISHED — ONLINE",
+      "badge_color": "#426BFF",
+      "purpose": "Personal developer portfolio website.",
+      "details": "Live interactive showcase built with React and Vite and hosted on Vercel.",
+      "technologies": ["React", "Vite", "JavaScript", "CSS", "Vercel"],
+      "card_asset": "assets/projects/portfolio.svg",
+      "url": "https://6ssb.vercel.app"
+    }
   ],
   "sections": [
     "about",

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180">
+  <defs>
+    <linearGradient id="ftr-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05060A"/>
+      <stop offset="55%" stop-color="#080D1B"/>
+      <stop offset="100%" stop-color="#05060A"/>
+    </linearGradient>
+    <linearGradient id="ftr-energy" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#426BFF"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#FF3158"/>
+    </linearGradient>
+    <radialGradient id="ftr-glow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#426BFF" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#05060A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="ftr-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#182246" stroke-width="1" stroke-opacity="0.7"/>
+    </pattern>
+  </defs>
+  <rect x="2" y="2" width="1196" height="176" rx="18" fill="url(#ftr-bg)" stroke="url(#ftr-energy)" stroke-width="1.8"/>
+  <rect x="2" y="2" width="1196" height="176" rx="18" fill="url(#ftr-grid)" opacity="0.45"/>
+  <ellipse cx="600" cy="90" rx="440" ry="75" fill="url(#ftr-glow)"/>
+  <circle cx="169" cy="97" r="2.5" fill="#426BFF" opacity="0.75"><animate attributeName="cy" values="97;87;97" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="2.6s" repeatCount="indefinite"/></circle>
+  <circle cx="528" cy="132" r="2.0" fill="#8B5CF6" opacity="0.75"><animate attributeName="cy" values="132;142;132" dur="3.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.3s" repeatCount="indefinite"/></circle>
+  <circle cx="548" cy="161" r="1.2" fill="#FF3158" opacity="0.75"><animate attributeName="cy" values="161;151;161" dur="4.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="4.0s" repeatCount="indefinite"/></circle>
+  <circle cx="1037" cy="65" r="2.5" fill="#F4F6FF" opacity="0.75"><animate attributeName="cy" values="65;75;65" dur="4.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="4.7s" repeatCount="indefinite"/></circle>
+  <circle cx="1094" cy="50" r="1.2" fill="#426BFF" opacity="0.75"><animate attributeName="cy" values="50;40;50" dur="5.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="5.4s" repeatCount="indefinite"/></circle>
+  <circle cx="768" cy="60" r="2.5" fill="#8B5CF6" opacity="0.75"><animate attributeName="cy" values="60;70;60" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="2.6s" repeatCount="indefinite"/></circle>
+  <circle cx="961" cy="147" r="1.2" fill="#FF3158" opacity="0.75"><animate attributeName="cy" values="147;137;147" dur="3.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.3s" repeatCount="indefinite"/></circle>
+  <circle cx="1106" cy="46" r="2.5" fill="#F4F6FF" opacity="0.75"><animate attributeName="cy" values="46;56;46" dur="4.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="4.0s" repeatCount="indefinite"/></circle>
+  <circle cx="301" cy="112" r="1.2" fill="#426BFF" opacity="0.75"><animate attributeName="cy" values="112;102;112" dur="4.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="4.7s" repeatCount="indefinite"/></circle>
+  <circle cx="43" cy="70" r="2.5" fill="#8B5CF6" opacity="0.75"><animate attributeName="cy" values="70;80;70" dur="5.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="5.4s" repeatCount="indefinite"/></circle>
+  <circle cx="444" cy="99" r="2.5" fill="#FF3158" opacity="0.75"><animate attributeName="cy" values="99;89;99" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="2.6s" repeatCount="indefinite"/></circle>
+  <circle cx="651" cy="69" r="2.0" fill="#F4F6FF" opacity="0.75"><animate attributeName="cy" values="69;79;69" dur="3.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.3s" repeatCount="indefinite"/></circle>
+  <circle cx="166" cy="69" r="2.0" fill="#426BFF" opacity="0.75"><animate attributeName="cy" values="69;59;69" dur="4.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="4.0s" repeatCount="indefinite"/></circle>
+  <circle cx="747" cy="121" r="1.2" fill="#8B5CF6" opacity="0.75"><animate attributeName="cy" values="121;131;121" dur="4.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="4.7s" repeatCount="indefinite"/></circle>
+  <circle cx="659" cy="40" r="2.5" fill="#FF3158" opacity="0.75"><animate attributeName="cy" values="40;30;40" dur="5.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="5.4s" repeatCount="indefinite"/></circle>
+  <circle cx="583" cy="22" r="1.2" fill="#F4F6FF" opacity="0.75"><animate attributeName="cy" values="22;32;22" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="2.6s" repeatCount="indefinite"/></circle>
+  <circle cx="742" cy="139" r="2.5" fill="#426BFF" opacity="0.75"><animate attributeName="cy" values="139;129;139" dur="3.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.3s" repeatCount="indefinite"/></circle>
+  <circle cx="139" cy="119" r="1.2" fill="#8B5CF6" opacity="0.75"><animate attributeName="cy" values="119;129;119" dur="4.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="4.0s" repeatCount="indefinite"/></circle>
+  <circle cx="896" cy="98" r="2.5" fill="#FF3158" opacity="0.75"><animate attributeName="cy" values="98;88;98" dur="4.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="4.7s" repeatCount="indefinite"/></circle>
+  <circle cx="784" cy="111" r="1.6" fill="#F4F6FF" opacity="0.75"><animate attributeName="cy" values="111;121;111" dur="5.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="5.4s" repeatCount="indefinite"/></circle>
+  <circle cx="400" cy="19" r="2.0" fill="#426BFF" opacity="0.75"><animate attributeName="cy" values="19;9;19" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="2.6s" repeatCount="indefinite"/></circle>
+  <circle cx="660" cy="21" r="2.0" fill="#8B5CF6" opacity="0.75"><animate attributeName="cy" values="21;31;21" dur="3.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.3s" repeatCount="indefinite"/></circle>
+  <circle cx="992" cy="100" r="2.5" fill="#FF3158" opacity="0.75"><animate attributeName="cy" values="100;90;100" dur="4.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="4.0s" repeatCount="indefinite"/></circle>
+  <circle cx="719" cy="26" r="1.6" fill="#F4F6FF" opacity="0.75"><animate attributeName="cy" values="26;36;26" dur="4.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="4.7s" repeatCount="indefinite"/></circle>
+  <circle cx="614" cy="103" r="1.2" fill="#426BFF" opacity="0.75"><animate attributeName="cy" values="103;93;103" dur="5.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="5.4s" repeatCount="indefinite"/></circle>
+  <circle cx="727" cy="33" r="2.0" fill="#8B5CF6" opacity="0.75"><animate attributeName="cy" values="33;43;33" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="2.6s" repeatCount="indefinite"/></circle>
+  <circle cx="258" cy="22" r="2.5" fill="#FF3158" opacity="0.75"><animate attributeName="cy" values="22;12;22" dur="3.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.3s" repeatCount="indefinite"/></circle>
+  <circle cx="72" cy="60" r="1.6" fill="#F4F6FF" opacity="0.75"><animate attributeName="cy" values="60;70;60" dur="4.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="4.0s" repeatCount="indefinite"/></circle>
+  <circle cx="1152" cy="64" r="1.2" fill="#426BFF" opacity="0.75"><animate attributeName="cy" values="64;54;64" dur="4.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="4.7s" repeatCount="indefinite"/></circle>
+  <circle cx="1120" cy="126" r="1.2" fill="#8B5CF6" opacity="0.75"><animate attributeName="cy" values="126;136;126" dur="5.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="5.4s" repeatCount="indefinite"/></circle>
+  <circle cx="1170" cy="43" r="2.0" fill="#FF3158" opacity="0.75"><animate attributeName="cy" values="43;33;43" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="2.6s" repeatCount="indefinite"/></circle>
+  <circle cx="815" cy="77" r="1.2" fill="#F4F6FF" opacity="0.75"><animate attributeName="cy" values="77;87;77" dur="3.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.95;0.25" dur="3.3s" repeatCount="indefinite"/></circle>
+  <ellipse cx="600" cy="90" rx="340" ry="52" fill="none" stroke="url(#ftr-energy)" stroke-width="1.4" stroke-opacity="0.55">
+    <animateTransform attributeName="transform" type="rotate" from="-4 600 90" to="356 600 90" dur="20s" repeatCount="indefinite"/>
+  </ellipse>
+  <text x="600" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="900" letter-spacing="8" fill="#F4F6FF">6SSB</text>
+  <rect x="470" y="98" width="260" height="2.5" rx="1.5" fill="url(#ftr-energy)"/>
+  <text x="600" y="126" text-anchor="middle" font-family="monospace" font-size="13.5" letter-spacing="4" fill="#94A3C8">BUILD. EXPLORE. EXPERIMENT.</text>
+  <text x="600" y="154" text-anchor="middle" font-family="monospace" font-size="11" fill="#426BFF">Gaming with learning is awesome. • 6ssb.vercel.app</text>
+</svg>

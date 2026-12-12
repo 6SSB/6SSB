@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+  <defs>
+    <linearGradient id="trm-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05060A"/>
+      <stop offset="55%" stop-color="#080D1B"/>
+      <stop offset="100%" stop-color="#05060A"/>
+    </linearGradient>
+    <linearGradient id="trm-energy" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#426BFF"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#FF3158"/>
+    </linearGradient>
+    <radialGradient id="trm-glow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#426BFF" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#05060A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="trm-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#182246" stroke-width="1" stroke-opacity="0.7"/>
+    </pattern>
+  </defs>
+  <rect x="2" y="2" width="896" height="256" rx="16" fill="#05060A" stroke="url(#trm-energy)" stroke-width="1.8"/>
+  <rect x="2" y="2" width="896" height="38" rx="16" fill="#080D1B"/>
+  <circle cx="28" cy="21" r="6" fill="#FF3158"/>
+  <circle cx="48" cy="21" r="6" fill="#8B5CF6"/>
+  <circle cx="68" cy="21" r="6" fill="#426BFF"/>
+  <text x="450" y="25" text-anchor="middle" font-family="monospace" font-size="12" fill="#94A3C8">6ssb@kerala:~ (simulated developer console)</text>
+  <g font-family="monospace" font-size="14">
+    <text x="32" y="78" fill="#426BFF">$ whoami</text>
+    <text x="32" y="102" fill="#F4F6FF">6SSB — Developer · Builder · Experimenter (Kerala, India)</text>
+    <text x="32" y="136" fill="#8B5CF6">$ cat stack.txt</text>
+    <text x="32" y="160" fill="#94A3C8">Python · React · Vite · Django · PostgreSQL · MCP · Web Security</text>
+    <text x="32" y="194" fill="#FF3158">$ echo "$PHILOSOPHY"</text>
+    <text x="32" y="218" fill="#F4F6FF">Gaming with learning is awesome. // BUILD. EXPLORE. EXPERIMENT.</text>
+  </g>
+  <rect x="492" y="205" width="10" height="16" fill="#426BFF">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+</svg>

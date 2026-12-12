@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#080D1B" stroke="#FF3158" stroke-width="2"/>
+  
+  <path d="M22 18v28M22 26l16 10M38 18v28" fill="none" stroke="#F4F6FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="54" y="56" text-anchor="end" font-family="monospace" font-size="9" font-weight="bold" fill="#FF3158">GT</text>
+</svg>

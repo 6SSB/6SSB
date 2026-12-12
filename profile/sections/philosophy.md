@@ -1,36 +1,28 @@
-
 <div align="center">
 
-# 05 / ENGINEERING PHILOSOPHY
+## `06` // DEVELOPMENT PHILOSOPHY
+
+> *"Gaming with learning is awesome."*
 
 </div>
 
-> Don't just use technology.
-> Understand it. Build with it. Experiment beyond it.
-
-### 01 — UNDERSTAND
-
-Learn the concepts behind the tools instead of depending
-entirely on ready-made solutions.
-
-### 02 — BUILD
-
-Turn knowledge into practical applications.
-
-### 03 — EXPERIMENT
-
-Explore unfamiliar technologies and discover new possibilities.
-
-### 04 — IMPROVE
-
-Learn from mistakes and continuously improve.
-
----
-
-<div align="center">
-
-# GAMING WITH LEARNING IS AWESOME.
-
-**6SSB — BUILD. EXPLORE. EXPERIMENT.**
-
-</div>
+<table>
+  <tr>
+    <td width="25%" align="center" valign="top">
+      <strong>01 · UNDERSTAND</strong><br/>
+      <sub>Learn how tools work beneath the surface.</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <strong>02 · BUILD</strong><br/>
+      <sub>Turn concepts into working applications.</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <strong>03 · EXPERIMENT</strong><br/>
+      <sub>Test unfamiliar tech without fear of breaking things.</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <strong>04 · SECURE</strong><br/>
+      <sub>Think about reliability and security from the start.</sub>
+    </td>
+  </tr>
+</table>

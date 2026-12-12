@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="205" viewBox="0 0 600 205">
+  <defs>
+    <linearGradient id="prj-maple-mc-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05060A"/>
+      <stop offset="55%" stop-color="#080D1B"/>
+      <stop offset="100%" stop-color="#05060A"/>
+    </linearGradient>
+    <linearGradient id="prj-maple-mc-energy" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#426BFF"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#FF3158"/>
+    </linearGradient>
+    <radialGradient id="prj-maple-mc-glow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#426BFF" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#05060A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="prj-maple-mc-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#182246" stroke-width="1" stroke-opacity="0.7"/>
+    </pattern>
+  </defs>
+  <rect x="2" y="2" width="596" height="201" rx="18" fill="url(#prj-maple-mc-bg)" stroke="#FF3158" stroke-width="1.8" stroke-opacity="0.85"/>
+  <rect x="2" y="2" width="596" height="201" rx="18" fill="url(#prj-maple-mc-grid)" opacity="0.45"/>
+  <circle cx="535" cy="52" r="78" fill="url(#prj-maple-mc-glow)"/>
+  <text x="28" y="34" font-family="monospace" font-size="11" letter-spacing="2" fill="#94A3C8">PROJECT // 03</text>
+  <rect x="403.6" y="18" width="168.4" height="24" rx="12" fill="#05060A" stroke="#FF3158" stroke-width="1.2"/>
+  <circle cx="416.6" cy="30" r="3.5" fill="#FF3158"/>
+  <text x="426.6" y="34" font-family="monospace" font-size="10.5" font-weight="bold" fill="#F4F6FF">COMPLETED — OFFLINE</text>
+  <text x="28" y="76" font-family="Arial, sans-serif" font-size="25" font-weight="bold" fill="#F4F6FF">Maple MC</text>
+  <text x="28" y="106" font-family="Arial, sans-serif" font-size="13.5" fill="#94A3C8">A Minecraft server project.</text>
+  <text x="28" y="130" font-family="monospace" font-size="11" fill="#FF3158">Completed server setup and community project; currently offline.</text>
+  <rect x="28" y="156" width="94" height="24" rx="12" fill="#05060A" stroke="#FF3158" stroke-opacity="0.65" stroke-width="1"/><text x="75.0" y="172" text-anchor="middle" font-family="monospace" font-size="11" fill="#F4F6FF">Minecraft</text><rect x="132" y="156" width="118" height="24" rx="12" fill="#05060A" stroke="#FF3158" stroke-opacity="0.65" stroke-width="1"/><text x="191.0" y="172" text-anchor="middle" font-family="monospace" font-size="11" fill="#F4F6FF">Server Setup</text><rect x="260" y="156" width="94" height="24" rx="12" fill="#05060A" stroke="#FF3158" stroke-opacity="0.65" stroke-width="1"/><text x="307.0" y="172" text-anchor="middle" font-family="monospace" font-size="11" fill="#F4F6FF">Community</text>
+</svg>

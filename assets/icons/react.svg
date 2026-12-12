@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#080D1B" stroke="#426BFF" stroke-width="2"/>
+  <ellipse cx="32" cy="32" rx="19" ry="7.5" fill="none" stroke="#426BFF" stroke-width="2"/><ellipse cx="32" cy="32" rx="19" ry="7.5" fill="none" stroke="#8B5CF6" stroke-width="2" transform="rotate(60 32 32)"/><ellipse cx="32" cy="32" rx="19" ry="7.5" fill="none" stroke="#FF3158" stroke-width="2" transform="rotate(-60 32 32)"/>
+  <path d="M32 32m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" fill="none" stroke="#F4F6FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="54" y="56" text-anchor="end" font-family="monospace" font-size="9" font-weight="bold" fill="#426BFF">RE</text>
+</svg>

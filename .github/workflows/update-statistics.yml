@@ -1,4 +1,3 @@
-
 name: Update 6SSB Statistics
 
 on:
@@ -30,10 +29,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Generate hero animation
-        run: python scripts/generate_animations.py
-
-      - name: Update statistics
+      - name: Update GitHub statistics
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/generate_stats.py
@@ -41,16 +37,19 @@ jobs:
       - name: Rebuild README
         run: python scripts/build_readme.py
 
-      - name: Commit generated files
+      - name: Validate assets and README
+        run: python scripts/validate_assets.py
+
+      - name: Commit updated statistics
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add README.md assets/animations/hero.gif assets/statistics/github-stats.svg
+          git add README.md assets/statistics/
 
           if git diff --cached --quiet; then
             echo "Everything is already up to date."
           else
-            git commit -m "Update 6SSB profile statistics"
+            git commit -m "chore(stats): update 6SSB GitHub statistics [skip ci]"
             git push
           fi
