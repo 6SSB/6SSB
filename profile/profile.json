@@ -1,0 +1,47 @@
+
+{
+  "identity": {
+    "username": "6SSB",
+    "display_name": "6SSB",
+    "role": "Full-Stack Developer & AI/ML Enthusiast",
+    "tagline": "BUILD. EXPLORE. EXPERIMENT.",
+    "portfolio": "https://6ssb.vercel.app",
+    "github": "https://github.com/6SSB",
+    "location": "Kerala, India",
+    "philosophy": "Gaming with learning is awesome."
+  },
+  "theme": {
+    "background": "#080B18",
+    "surface": "#10152C",
+    "blue": "#526BFF",
+    "violet": "#8255D9",
+    "red": "#F04468",
+    "text": "#FFFFFF"
+  },
+  "technologies": {
+    "languages": ["Python", "JavaScript", "HTML", "CSS"],
+    "frontend": ["React", "Vite"],
+    "backend": ["Django"],
+    "database": ["PostgreSQL"],
+    "tools": ["Git", "GitHub", "VS Code"],
+    "infrastructure": ["Linux", "Vercel"],
+    "protocols": ["MCP"]
+  },
+  "interests": [
+    "Full-Stack Development",
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Backend Engineering",
+    "Cybersecurity",
+    "Infrastructure",
+    "Community Technology",
+    "Game Development"
+  ],
+  "sections": [
+    "about",
+    "skills",
+    "projects",
+    "community",
+    "philosophy"
+  ]
+}

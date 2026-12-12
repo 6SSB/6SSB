@@ -1,0 +1,56 @@
+
+name: Update 6SSB Statistics
+
+on:
+  schedule:
+    - cron: "17 3 * * 1"
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Generate hero animation
+        run: python scripts/generate_animations.py
+
+      - name: Update statistics
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_stats.py
+
+      - name: Rebuild README
+        run: python scripts/build_readme.py
+
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add README.md assets/animations/hero.gif assets/statistics/github-stats.svg
+
+          if git diff --cached --quiet; then
+            echo "Everything is already up to date."
+          else
+            git commit -m "Update 6SSB profile statistics"
+            git push
+          fi
